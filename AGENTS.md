@@ -2,6 +2,9 @@
 
 This file provides guidance to AI coding agents when working with code in this repository.
 
+For contribution conventions — commit-message format, atomic commits, code layout, and
+more — follow the guidelines in [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Project Overview
 
 zcheapstr provides `CheapStr`, an immutable, cheaply cloneable string type with borrowed, static,
@@ -11,8 +14,6 @@ zvariant crate.
 
 ## Conventions
 
-- **Commit style**: gimoji emoji-prefixed commit messages, enforced by commitlint via
-  `@gimoji/commitlint-config-gimoji`.
 - **Formatting**: `cargo +nightly fmt` (the repo's `.rustfmt.toml` uses nightly-only options).
 - **MSRV**: 1.87.
 - **Line length**: 100 chars, in code and docs alike.
