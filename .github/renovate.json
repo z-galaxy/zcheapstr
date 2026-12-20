@@ -1,0 +1,41 @@
+{
+  "cargo": {
+    "lockFileMaintenance": {
+      "enabled": true
+    }
+  },
+  "packageRules": [
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "commitMessageAction": "⬆️  Update"
+    },
+    {
+      "matchManagers": [
+        "cargo"
+      ],
+      "commitMessageAction": "⬆️  Update",
+      "commitMessageTopic": "{{depName}}"
+    },
+    {
+      "matchManagers": [
+        "cargo"
+      ],
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "commitMessageTopic": "Cargo.lock"
+    },
+    {
+      "matchUpdateTypes": [
+        "patch",
+        "pin",
+        "digest"
+      ],
+      "commitMessageAction": "⬆️  micro: Update",
+      "automerge": true,
+      "rebaseWhen": "conflicted"
+    }
+  ]
+}
