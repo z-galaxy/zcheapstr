@@ -25,7 +25,7 @@ one. This saves you from spending time on a change that we can't accept, for exa
 against a deliberate design decision. Trivial fixes, such as for a typo, a broken link or an obvious
 one-line bug, are exempt. If in doubt, ask in an issue first. Don't disclose a suspected security
 vulnerability in an issue or a pull request, though: report it privately to Zeeshan
-(zeeshanak@gnome.org).
+(zeenix@z-gala.xyz).
 
 Same rules apply here as for bug reports and feature requests. Plus:
 
@@ -147,4 +147,4 @@ cargo check --target x86_64-unknown-none --all-features
 
 In all zcheapstr-related forums, we follow the
 [Rust Code of Conduct](https://www.rust-lang.org/conduct.html). For escalation or moderation issues
-please contact Zeeshan (zeeshanak@gnome.org) instead of the Rust moderation team.
+please contact Zeeshan (zeenix@z-gala.xyz) instead of the Rust moderation team.
