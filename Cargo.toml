@@ -16,6 +16,10 @@ readme = "README.md"
 default = []
 serde = ["dep:serde"]
 
+[lints.clippy]
+# Use `<module>/mod.rs` when a module has submodules in separate files.
+self_named_module_files = "warn"
+
 [dependencies]
 serde = { version = "1.0", default-features = false, features = ["derive"], optional = true }
 
